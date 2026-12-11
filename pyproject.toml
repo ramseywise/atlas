@@ -20,13 +20,13 @@ dependencies = [
 
     # LangGraph / Anthropic
     "langgraph>=1.2.25",
-    "anthropic>=2.16.0",
+    "anthropic>=2.18.0",
 
     # Knowledge graph
     "neo4j>=6.4.1",
 
     # API
-    "fastapi>=0.165.1",
+    "fastapi>=0.165.2",
     "uvicorn[standard]>=0.54.0",
 
     # Reporting
@@ -37,7 +37,7 @@ dependencies = [
     "httpx>=0.29.0",
 
     # Crypto
-    "ccxt>=4.5.95",
+    "ccxt>=4.5.96",
 ]
 
 [project.optional-dependencies]
