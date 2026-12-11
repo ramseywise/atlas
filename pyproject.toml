@@ -27,7 +27,7 @@ dependencies = [
 
     # API
     "fastapi>=0.165.2",
-    "uvicorn[standard]>=0.54.0",
+    "uvicorn[standard]>=0.56.0",
 
     # Reporting
     "rich>=13.0.0",
