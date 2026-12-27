@@ -8,7 +8,8 @@ permissions:
 jobs:
   wait-for-ci:
     if: github.actor == 'dependabot[bot]'
-    uses: ramseywise/ai-project-template/.github/workflows/python-ci.yml@main
+    # galactus has no release tags; pinned to main as of 2026-12-17
+    uses: ramseywise/galactus/.github/workflows/python-ci.yml@b2e152d0c222a74f9d5551d35d32ad199fc1ed58
     with:
       lint-paths: "src core evals tests"
       lint-blocking: false
