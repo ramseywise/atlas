@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 dependencies = [
     # Core data
     "polars>=2.2.0",
-    "numpy>=2.5.5",
+    "numpy>=2.6.0",
     "pandas>=3.1.2",          # statsforecast requires pandas
 
     # ML / forecasting
@@ -26,7 +26,7 @@ dependencies = [
     "neo4j>=6.4.1",
 
     # API
-    "fastapi>=0.169.0",
+    "fastapi>=0.170.3",
     "uvicorn[standard]>=0.58.0",
 
     # Reporting
@@ -37,7 +37,7 @@ dependencies = [
     "httpx>=0.29.0",
 
     # Crypto
-    "ccxt>=4.5.99",
+    "ccxt>=4.6.0",
 ]
 
 [project.optional-dependencies]
